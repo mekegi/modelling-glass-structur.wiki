@@ -1,5 +1,5 @@
-  * [Algorithm Алгоритм]
-  * [MapleSintaxis Синтаксис Maple]
-  * [Program Программа]
-  * [InputFormat Файл input.txt]
-  * [Sample Примеры картинок]
+  * [Алгоритм](Algorithm)
+  * [Синтаксис Maple](MapleSintaxis)
+  * [Программа](Program)
+  * [Файл input.txt](InputFormat)
+  * [Примеры картинок](Sample)
