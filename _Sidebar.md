@@ -1,4 +1,4 @@
-  * [Алгоритм](Algorithm)
+  * [Алгоритм](Home)
   * [Синтаксис Maple](MapleSintaxis)
   * [Программа](Program)
   * [Файл input.txt](InputFormat)
